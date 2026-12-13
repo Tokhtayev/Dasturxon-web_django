@@ -1,0 +1,17 @@
+[run]
+source = core
+branch = True
+omit =
+    */migrations/*
+    core/migrations/*
+    core/tests.py
+    core/management/*
+    tests/*
+    */__pycache__/*
+
+[report]
+show_missing = True
+skip_covered = False
+
+[html]
+directory = htmlcov

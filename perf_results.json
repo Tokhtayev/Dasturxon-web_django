@@ -1,0 +1,46 @@
+{
+  "load_test": {
+    "name": "Load Test (10 concurrent, 100 req -> /feed/)",
+    "total_requests": 100,
+    "ok_2xx_3xx": 100,
+    "errors": 0,
+    "elapsed_s": 0.44,
+    "rps": 225.16,
+    "avg_ms": 42.83,
+    "p95_ms": 60.28,
+    "max_ms": 67.62
+  },
+  "stress_25": {
+    "name": "Stress Test Step 1 (25 concurrent, 150 req -> /login/)",
+    "total_requests": 150,
+    "ok_2xx_3xx": 150,
+    "errors": 0,
+    "elapsed_s": 1.04,
+    "rps": 144.26,
+    "avg_ms": 72.17,
+    "p95_ms": 515.05,
+    "max_ms": 1029.86
+  },
+  "stress_50": {
+    "name": "Stress Test Step 2 (50 concurrent, 250 req -> /login/)",
+    "total_requests": 250,
+    "ok_2xx_3xx": 250,
+    "errors": 0,
+    "elapsed_s": 1.54,
+    "rps": 162.7,
+    "avg_ms": 134.81,
+    "p95_ms": 1022.2,
+    "max_ms": 1525.48
+  },
+  "soak_test": {
+    "name": "Soak Test (10s, 6 workers)",
+    "total_requests": 1751,
+    "ok_2xx_3xx": 1751,
+    "errors": 0,
+    "elapsed_s": 10.02,
+    "rps": 174.67,
+    "avg_ms": 34.3,
+    "p95_ms": 55.19,
+    "max_ms": 92.87
+  }
+}
